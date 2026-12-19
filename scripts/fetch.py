@@ -60,8 +60,15 @@ if __name__ == "__main__":
                 items.append(job.result())
             except Exception as exc:
                 print(exc, flush=True)
-    (ROOT / "reports" / "sources.json").write_text(
-        json.dumps(sorted(items, key=lambda x: x["file"]), indent=2)
-    )
     if len(items) != len(jobs):
         raise SystemExit(1)
+    manifest = ROOT / "reports" / "sources.json"
+    items.sort(key=lambda x: x["file"])
+    if manifest.exists():
+        baseline = json.loads(manifest.read_text(encoding="utf8"))
+        if items != sorted(baseline, key=lambda x: x["file"]):
+            raise ValueError(
+                "Archive details differ from the published checksums. Review the data revision before rebuilding."
+            )
+    else:
+        manifest.write_text(json.dumps(items, indent=2), encoding="utf8")

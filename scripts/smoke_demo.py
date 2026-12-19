@@ -50,7 +50,18 @@ def check():
         page.goto(URL + "#tour")
         page.reload()
         guide = page.get_by_role("region", name="分步导览")
-        for i in range(1, 9):
+        questions = [
+            "为什么有车",
+            "车从哪里来",
+            "早高峰",
+            "哪辆货车",
+            "去程和返程",
+            "整个月",
+            "复查做过",
+            "哪些是真实记录",
+        ]
+        for i, question in enumerate(questions, 1):
+            expect(guide.get_by_role("heading")).to_contain_text(question)
             expect(guide).to_contain_text(f"{i} / 8")
             guide.get_by_role("button", name="下一步" if i < 8 else "结束导览").click()
         expect(guide).to_have_count(0)

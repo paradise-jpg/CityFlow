@@ -634,6 +634,15 @@ tbody tr:hover {
   color: var(--teal);
   background: #f1fcf8;
 }
+.section .plot + .ticks {
+  margin-inline: 1%;
+}
+.section .plot + .ticks span {
+  flex: 1 1 0;
+  min-width: 0;
+  white-space: nowrap;
+  text-align: center;
+}
 .section .plot {
   height: 155px;
   margin: 14px 0 4px;
@@ -939,7 +948,7 @@ footer span {
     font-size: 10px;
   }
   .section .ticks span:nth-child(2n) {
-    display: none;
+    visibility: hidden;
   }
   .row.between {
     flex-wrap: wrap;
@@ -1007,8 +1016,8 @@ footer span {
   .heading {
     gap: 8px;
   }
-  .section .ticks span:nth-child(3n) {
-    display: none;
+  .section .ticks span:not(:nth-child(4n + 1)) {
+    visibility: hidden;
   }
   .heading p {
     line-height: 1.6;

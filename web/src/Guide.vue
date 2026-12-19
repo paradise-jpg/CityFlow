@@ -36,7 +36,7 @@ const lesson = computed(() => {
   const [none, react, pred] = p.run.policies.map((r) => r.sites[p.step][p.station][3])
   const flow = p.side ? '归还' : '借出'
   const example = p.run.policies[p.strategy].jobs.find((j) => j[3] === p.station)
-  const [_, r, q] = p.month.totals
+  const [, r, q] = p.month.totals
   const diff = r.miss - q.miss
   const hr = 8
   return [
@@ -46,7 +46,7 @@ const lesson = computed(() => {
       site.name +
         ' 到 ' +
         time((p.step + 1) * 15) +
-        ' 的累计满桩等待依次为 ' +
+        ' 在无调度、库存响应、预测调度下的满桩等待依次为 ' +
         [none, react, pred].join('、') +
         ' 次。上方卡片统计全城，站点卡片只看这一站。',
     ],
@@ -123,7 +123,7 @@ const lesson = computed(() => {
         ' 条，再用相同请求比较不同调度策略。',
       '历史文件只包含完成的骑行。站点容量和初始库存是模型假设，拒借、等待和里程均为模拟结果。',
     ],
-  ][p.tab]
+  ][index.value]
 })
 function advance(delta: number) {
   const i = pages[index.value + delta]
