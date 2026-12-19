@@ -4,7 +4,7 @@ permissions:
   contents: read
 jobs:
   portfolio:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v6
@@ -37,8 +37,9 @@ jobs:
       - name: Exercise the offline demo and capture reference views
         run: python scripts/smoke_demo.py
       - uses: actions/upload-artifact@v5
+        if: always()
         with:
           name: cityflow-screens
           path: test-results/*.png
           retention-days: 7
-          if-no-files-found: error
+          if-no-files-found: warn
