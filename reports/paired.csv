@@ -1,0 +1,84 @@
+﻿index,id,name,requests,meanMiss,ridgeMiss,meanFull,ridgeFull,meanMoved,ridgeMoved,gap
+81,JC115,Grove St PATH,4583,107,146,236,224,1660,1600,39
+3,HB106,River St & Newark St,3964,280,261,535,609,1470,1436,-19
+79,JC109,Bergen Ave & Sip Ave,2003,54,73,94,145,574,543,19
+82,JC116,Exchange Pl,2204,25,41,147,181,549,524,16
+27,HB609,River St & 1 St,2423,59,51,44,54,526,529,-8
+30,HB612,Newark St & Washington St,1751,20,13,59,63,494,500,-7
+14,HB404,Mama Johnson Field - 4 St & Jackson St,848,1,5,3,2,278,278,4
+62,JC077,Astor Place,385,6,2,0,3,154,145,-4
+65,JC081,Brunswick & 6th,1016,5,9,0,0,241,231,4
+70,JC095,Bergen Ave,550,4,8,0,1,196,193,4
+42,JC023,Brunswick St,1400,1,4,0,0,368,335,3
+0,HB101,Hoboken Terminal - Hudson St & Hudson Pl,3052,0,2,0,0,597,590,2
+16,HB408,Marshall St & 2 St,1459,3,1,0,2,321,313,-2
+18,HB501,Columbus Park - Clinton St & 9 St,2132,2,0,0,1,392,390,-2
+26,HB608,2 St & Park Ave,1274,3,1,0,0,193,165,-2
+31,JC002,Paulus Hook,928,3,5,44,56,204,169,2
+54,JC059,Heights Elevator,492,10,8,2,0,141,133,-2
+68,JC093,Fairmount Ave,595,3,1,2,0,181,174,-2
+69,JC094,Glenwood Ave,392,0,2,0,0,92,84,2
+72,JC098,Washington St,1543,2,0,12,13,236,213,-2
+76,JC104,Harborside,1457,22,24,79,89,269,251,2
+1,HB103,South Waterfront Walkway - Sinatra Dr & 1 St,1737,18,19,63,74,514,495,1
+8,HB302,6 St & Grand St,954,1,0,1,0,292,309,-1
+9,HB303,Clinton St & 7 St,1643,2,1,0,0,316,284,-1
+17,HB409,Clinton St & Newark St,1429,0,1,0,0,164,160,1
+22,HB508,Monroe St & 11 St,913,1,2,17,5,213,212,1
+25,HB603,8 St & Washington St,1980,1,0,0,1,349,338,-1
+33,JC006,Warren St,1854,12,11,0,0,253,206,-1
+40,JC020,Baldwin at Montgomery,920,1,0,0,0,216,215,-1
+41,JC022,Oakland Ave,807,16,15,1,0,338,333,-1
+46,JC034,Christ Hospital,751,2,1,0,0,252,243,-1
+48,JC038,Essex Light Rail,690,4,5,7,6,95,95,1
+50,JC052,Liberty Light Rail,1664,1,0,0,2,413,416,-1
+52,JC055,McGinley Square,1237,5,6,0,0,372,366,1
+61,JC076,Dixon Mills,900,0,1,0,0,248,223,1
+63,JC078,Lafayette Park,620,1,2,0,0,219,223,1
+66,JC082,Manila & 1st,1644,0,1,20,15,271,288,1
+67,JC084,Communipaw & Berry Lane,463,0,1,1,0,156,147,1
+2,HB105,City Hall - Washington St & 1 St,1531,0,0,0,0,112,101,0
+4,HB201,12 St & Sinatra Dr N,1724,0,0,4,0,342,345,0
+5,HB202,14 St Ferry - 14 St & Shipyard Ln,2283,3,3,0,0,242,260,0
+6,HB203,Bloomfield St & 15 St,1316,0,0,0,0,114,80,0
+7,HB301,4 St & Grand St,1424,0,0,0,0,355,331,0
+10,HB304,7 St & Monroe St,1393,3,3,0,0,319,312,0
+11,HB305,9 St HBLR - Jackson St & 8 St,1700,0,0,0,0,311,294,0
+12,HB401,Southwest Park - Jackson St & Observer Hwy,1586,3,3,0,0,278,275,0
+13,HB402,Madison St & 1 St,1650,0,0,2,3,406,373,0
+15,HB407,Adams St & 2 St,1213,0,0,0,0,276,273,0
+19,HB502,11 St & Washington St,2209,0,0,0,0,390,396,0
+20,HB505,Willow Ave & 12 St,1780,0,0,0,0,189,143,0
+21,HB506,Grand St & 14 St,0,0,0,0,0,0,0,0
+23,HB601,Church Sq Park - 5 St & Park Ave,1753,0,0,0,0,267,252,0
+24,HB602,Stevens - River Ter & 6 St,1610,0,0,7,7,243,241,0
+28,HB610,Adams St & 12 St,1021,0,0,0,1,186,186,0
+29,HB611,4 St & River St,1758,0,0,0,0,249,221,0
+32,JC003,City Hall,1233,2,2,14,8,273,253,0
+34,JC008,Newport Pkwy,2052,0,0,0,0,207,174,0
+35,JC009,Hamilton Park,2565,0,0,0,0,556,513,0
+36,JC013,Marin Light Rail,1840,0,0,0,0,464,407,0
+37,JC014,Columbus Drive,1879,0,0,0,0,253,223,0
+38,JC018,5 Corners Library,370,0,0,0,0,70,67,0
+39,JC019,Hilltop,985,1,1,0,0,206,199,0
+43,JC024,Pershing Field,689,1,1,0,0,164,148,0
+44,JC027,Jersey & 6th St,773,2,2,0,0,219,210,0
+45,JC032,Newark Ave,1554,0,0,0,2,226,253,0
+47,JC035,Van Vorst Park,1109,0,0,0,0,199,229,0
+49,JC051,Union St,240,0,0,0,0,14,20,0
+51,JC053,Lincoln Park,697,4,4,5,0,146,153,0
+53,JC057,Riverview Park,808,2,2,0,0,260,246,0
+55,JC063,Jackson Square,168,0,0,0,0,0,0,0
+56,JC065,Dey St,427,0,0,0,0,66,51,0
+57,JC066,Newport PATH,2293,0,0,22,9,341,292,0
+58,JC072,Morris Canal,1067,0,0,0,0,193,153,0
+59,JC074,Jersey & 3rd,1033,0,0,0,0,140,133,0
+60,JC075,Monmouth & 6th,829,3,3,0,0,243,223,0
+64,JC080,Leonard Gordon Park,360,0,0,0,0,79,104,0
+71,JC097,York St & Marin Blvd,717,0,0,0,0,132,119,0
+73,JC099,Montgomery St,781,0,0,0,0,157,131,0
+74,JC102,Grand St,1215,0,0,22,18,169,116,0
+75,JC103,Journal Square,985,20,20,34,39,262,265,0
+77,JC105,Hoboken Ave at Monmouth St,2003,3,3,0,0,474,481,0
+78,JC108,Bergen Ave & Stegman St,155,0,0,1,2,11,11,0
+80,JC110,JC Medical Center,1277,0,0,0,0,244,237,0

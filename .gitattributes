@@ -1,0 +1,10 @@
+* text=auto
+*.cmd text eol=crlf
+*.json text eol=lf
+*.py text eol=lf
+*.vue text eol=lf
+*.c text eol=lf
+docs/index.html -text -diff
+*.png binary
+*.md text eol=lf
+*.yml text eol=lf

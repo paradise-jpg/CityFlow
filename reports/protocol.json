@@ -1,0 +1,17 @@
+{
+ "selection_month":"2025-09",
+ "evaluation_month":"2025-10",
+ "candidate_models":[0,1,2],
+ "candidate_fleets":[1,2,3,4,5,6],
+ "monthly_km_budget_september":11000,
+ "fixed_daily_equivalent_km":366.6666666666667,
+ "evaluation_days":31,
+ "inventory_percent":50,
+ "truck_capacity":10,
+ "shock":0,
+ "weight_blocked":0.5,
+ "primary_objective":"miss + 0.5 * blocked, then lower kilometers",
+ "selected_on_september":{"trucks":3,"model":1},
+ "comparators":["none","reactive","ridge","last_week"],
+ "rule":"Retain August station cohort and capacities. Freeze ridge weights; update only past-day lags at midnight. Report budget violations without replacing winner. October is a one-month temporal holdout."
+}
